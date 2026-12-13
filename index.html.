@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d0b">
+  <title>ClanZone | La comunidad de clanes</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #080d0b;
+      color: #f2f7f3;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #203329;
+    }
+    .logo { font-size: 25px; font-weight: bold; }
+    .logo span { color: #31d47b; }
+    nav a {
+      color: #b6c8bd;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 14px;
+    }
+    .hero {
+      text-align: center;
+      padding: 90px 20px 70px;
+      background: radial-gradient(ellipse at top, #17452e, #080d0b 70%);
+    }
+    .tag {
+      color: #31d47b;
+      border: 1px solid #286743;
+      padding: 8px 14px;
+      border-radius: 30px;
+      display: inline-block;
+      margin-bottom: 25px;
+    }
+    h1 { font-size: clamp(38px, 8vw, 65px); }
+    h1 span { color: #31d47b; }
+    .hero p {
+      color: #a9bbb0;
+      max-width: 550px;
+      margin: 20px auto 30px;
+      line-height: 1.7;
+    }
+    .btn {
+      display: inline-block;
+      background: #31d47b;
+      color: #07130b;
+      padding: 15px 25px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section { padding: 55px 20px; max-width: 1050px; margin: auto; }
+    h2 { font-size: 30px; margin-bottom: 15px; }
+    .subtitle { color: #a9bbb0; margin-bottom: 30px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #101b14;
+      border: 1px solid #263d2e;
+      padding: 25px;
+      border-radius: 13px;
+    }
+    .card h3 { margin-bottom: 12px; color: #45dc89; }
+    .card p { color: #a9bbb0; line-height: 1.6; }
+    .community {
+      text-align: center;
+      background: #101b14;
+      border-radius: 18px;
+      padding: 45px 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      color: #81958a;
+      border-top: 1px solid #203329;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    @media(max-width: 500px) {
+      nav a { margin-left: 8px; font-size: 12px; }
+      header { padding: 17px 12px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">CLAN<span>ZONE</span></div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#clanes">Clanes</a>
+    <a href="#comunidad">Comunidad</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero" id="inicio">
+    <div class="tag">TU COMUNIDAD GAMER</div>
+    <h1>Tu clan. Tu equipo.<br><span>Tu zona.</span></h1>
+    <p>
+      Descubre clanes, encuentra compañeros,
+      recluta jugadores y lleva tu comunidad
+      de Free Fire al siguiente nivel.
+    </p>
+    <a href="#clanes" class="btn">Explorar ClanZone</a>
+  </div>
+
+  <section id="clanes">
+    <h2>Todo para tu clan</h2>
+    <p class="subtitle">
+      Las herramientas que necesitas para crecer
+      junto a tu comunidad.
+    </p>
+
+    <div class="cards">
+      <article class="card">
+        <h3>⚔️ Encuentra clanes</h3>
+        <p>Descubre comunidades y encuentra un equipo
+        que comparta tus objetivos.</p>
+      </article>
+
+      <article class="card">
+        <h3>👥 Recluta jugadores</h3>
+        <p>Conecta con nuevos jugadores y haz crecer
+        tu comunidad.</p>
+      </article>
+
+      <article class="card">
+        <h3>🏆 Compite y crece</h3>
+        <p>Prepara tu clan para desafíos y
+        competiciones comunitarias.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="comunidad">
+    <div class="community">
+      <h2>La comunidad comienza aquí.</h2>
+      <p class="subtitle">
+        Estamos construyendo un nuevo espacio
+        para los clanes de todo el mundo.
+      </p>
+      <a href="#inicio" class="btn">Conocer ClanZone</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 ClanZone. Todos los derechos reservados.</p>
+  <p>Proyecto independiente. No afiliado ni respaldado por Garena.</p>
+</footer>
+
+</body>
+</html>
