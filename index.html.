@@ -4,12 +4,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ClanZone: encuentra clanes, jugadores y comunidades de Free Fire.">
   <title>ClanZone | Tu clan, tu equipo</title>
+
   <style>
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -19,36 +25,51 @@
     }
 
     header {
+      background: #101914;
+      border-bottom: 1px solid #263b2e;
       padding: 20px 8%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: #101914;
-      border-bottom: 1px solid #263b2e;
     }
 
     .logo {
-      font-size: 27px;
-      font-weight: bold;
       color: #39e879;
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
     }
 
     nav a {
       color: white;
       text-decoration: none;
-      margin-left: 18px;
       font-size: 14px;
     }
 
+    nav a:hover {
+      color: #39e879;
+    }
+
     .hero {
-      text-align: center;
+      min-height: 480px;
       padding: 100px 20px;
-      background: radial-gradient(circle, #153b25, #080d0b 70%);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle, #19452b, #080d0b 75%);
     }
 
     .hero h1 {
-      font-size: clamp(38px, 7vw, 65px);
-      margin-bottom: 20px;
+      font-size: clamp(40px, 8vw, 70px);
+      line-height: 1.15;
+      margin-bottom: 22px;
     }
 
     .hero h1 span {
@@ -56,73 +77,113 @@
     }
 
     .hero p {
-      color: #bdc9c0;
+      max-width: 620px;
+      color: #c2cec5;
       font-size: 18px;
-      max-width: 600px;
-      margin: auto;
-      line-height: 1.6;
+      line-height: 1.7;
     }
 
     .button {
       display: inline-block;
       margin-top: 30px;
-      padding: 15px 30px;
+      padding: 15px 32px;
       background: #39e879;
       color: #07120b;
-      text-decoration: none;
       border-radius: 8px;
+      text-decoration: none;
       font-weight: bold;
     }
 
+    .button:hover {
+      background: #25c962;
+    }
+
     .sections {
-      padding: 65px 8%;
+      padding: 75px 8%;
       text-align: center;
     }
 
     .sections h2 {
-      font-size: 32px;
-      margin-bottom: 35px;
+      font-size: 34px;
+      margin-bottom: 15px;
+    }
+
+    .subtitle {
+      color: #9eafa3;
+      margin-bottom: 40px;
     }
 
     .cards {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
+      gap: 22px;
     }
 
     .card {
+      padding: 35px 22px;
       background: #111b15;
-      border: 1px solid #263b2e;
-      border-radius: 12px;
-      padding: 30px 20px;
+      border: 1px solid #294333;
+      border-radius: 13px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      border-color: #39e879;
+      transform: translateY(-4px);
+    }
+
+    .card .emoji {
+      font-size: 38px;
+      margin-bottom: 18px;
     }
 
     .card h3 {
       color: #39e879;
       margin-bottom: 12px;
+      font-size: 21px;
     }
 
     .card p {
       color: #bdc9c0;
-      line-height: 1.5;
+      line-height: 1.6;
+    }
+
+    .community {
+      padding: 65px 20px;
+      text-align: center;
+      background: #101914;
+    }
+
+    .community h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .community p {
+      color: #bdc9c0;
+      line-height: 1.6;
     }
 
     footer {
       padding: 30px 15px;
       text-align: center;
       color: #829087;
-      background: #101914;
       font-size: 13px;
+      line-height: 1.8;
     }
 
     @media (max-width: 600px) {
       header {
         flex-direction: column;
+        gap: 20px;
+      }
+
+      nav {
         gap: 15px;
       }
 
-      nav a {
-        margin: 0 7px;
+      .hero {
+        padding: 75px 20px;
       }
     }
   </style>
@@ -132,6 +193,7 @@
 
   <header>
     <div class="logo">CLANZONE</div>
+
     <nav>
       <a href="#clanes">Clanes</a>
       <a href="#jugadores">Jugadores</a>
@@ -139,38 +201,73 @@
     </nav>
   </header>
 
-  <section class="hero">
-    <h1>Tu clan. Tu equipo.<br><span>Tu zona.</span></h1>
-    <p>
-      Encuentra jugadores, crea tu clan y conecta
-      con comunidades de Free Fire de todo el mundo.
-    </p>
-    <a href="#clanes" class="button">Explorar ClanZone</a>
-  </section>
+  <main>
 
-  <section class="sections" id="clanes">
-    <h2>Encuentra tu comunidad</h2>
+    <section class="hero">
+      <h1>Tu clan. Tu equipo.<br><span>Tu zona.</span></h1>
 
-    <div class="cards">
-      <div class="card">
-        <h3>⚔️ Clanes</h3>
-        <p>Descubre clanes y encuentra el equipo ideal para ti.</p>
+      <p>
+        Una plataforma para conectar jugadores,
+        descubrir clanes y construir comunidades
+        de Free Fire alrededor del mundo.
+      </p>
+
+      <a href="#clanes" class="button">Explorar ClanZone</a>
+    </section>
+
+    <section class="sections" id="clanes">
+      <h2>Todo comienza con tu equipo</h2>
+      <p class="subtitle">
+        Encuentra tu lugar dentro de la comunidad.
+      </p>
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="emoji">⚔️</div>
+          <h3>Clanes</h3>
+          <p>
+            Descubre comunidades, conoce sus requisitos
+            y encuentra un clan para formar equipo.
+          </p>
+        </div>
+
+        <div class="card" id="jugadores">
+          <div class="emoji">👥</div>
+          <h3>Jugadores</h3>
+          <p>
+            Conecta con otros jugadores y encuentra
+            compañeros para tus próximas partidas.
+          </p>
+        </div>
+
+        <div class="card" id="torneos">
+          <div class="emoji">🏆</div>
+          <h3>Torneos</h3>
+          <p>
+            Descubre competiciones y prepárate
+            para demostrar el potencial de tu equipo.
+          </p>
+        </div>
+
       </div>
+    </section>
 
-      <div class="card" id="jugadores">
-        <h3>👥 Jugadores</h3>
-        <p>Conoce nuevos jugadores y forma tu equipo.</p>
-      </div>
+    <section class="community">
+      <h2>Tu comunidad te espera</h2>
+      <p>
+        ClanZone quiere reunir a jugadores de todo el mundo
+        en un solo lugar.
+      </p>
+    </section>
 
-      <div class="card" id="torneos">
-        <h3>🏆 Torneos</h3>
-        <p>Prepárate para competir y demostrar tu talento.</p>
-      </div>
-    </div>
-  </section>
+  </main>
 
   <footer>
-    ClanZone © 2026 - Comunidad independiente.
+    <strong>CLANZONE © 2026</strong>
+    <br>
+    Plataforma independiente creada por la comunidad.
+    <br>
     No está afiliada ni respaldada por Garena.
   </footer>
 
